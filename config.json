@@ -1,0 +1,8 @@
+# TranslatePDF 配置文件
+{
+  "source_lang": "en",
+  "target_lang": "zh-CN",
+  "font_path": "C:\\Windows\\Fonts\\simhei.ttf",
+  "font_name": "ChineseFont",
+  "translator": "google"
+}
